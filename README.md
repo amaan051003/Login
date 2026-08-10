@@ -12,12 +12,12 @@ A modern and responsive **Login & Sign Up authentication interface** built with 
 
 ### Sign Up
 
-![Login Page](./Screenshot/Screenshot%202026-08-10%20170408.png)
+![Sign up](./Screenshot/Screenshot%202026-08-10%20170457.png)
 
 ### Dark / Light Theme
 
 ![Login Page](./Screenshot/Screenshot%202026-08-10%20170408.png)
-![Login Page](./Screenshot/Screenshot%202026-08-10%20170408.png)
+![Login Page](./Screenshot/Screenshot%202026-08-10%20170431.png)
 
 You can add your screenshots to the project like:
 
