@@ -1,0 +1,172 @@
+@import url("https://fonts.googleapis.com/css2?family=Sono:wght@200..800&display=swap");
+@import "tailwindcss";
+
+:root {
+  --bg: #ffffff;
+  --input: #f5f7fb;
+  --text: #000000;
+  --text-inverse: #ffffff;
+  --border: #d1d5db;
+  --radius: 50px;
+  --dusk: #111827;
+
+  --text-muted: #4b5563;
+
+  --surface: #ffffff;
+  --surface-hover: #f9fafb;
+
+  --accent: #7c3aed;
+  --accent-hover: #8b5cf6;
+
+  --button: #171717;
+  --button-hover: #404040;
+
+  --icon: #9ca3af;
+
+  --orb-1: #8b5cf6;
+  --orb-2: #ffb088;
+  --orb-3: #8ef0c4;
+
+  --ink: #08070c;
+  --mist: #f6f5f8;
+  --graphite: #0f0f14;
+  --charcoal: #111111;
+
+  --violet: #7c6cf6;
+  --violet-deep: #5b4fe8;
+  --magenta: #b24fe8;
+  --rose: #f0577e;
+  --amber: #f0b45e;
+  --teal: #3fd6c6;
+
+  --periwinkle: #b7adff;
+  --peach: #ffd8a8;
+  --mint: #9ce8dc;
+
+  --drift: driftSlow 12s ease-in-out infinite;
+}
+
+.dark {
+  --bg: #000000;
+  --input: #1a1a1a;
+  --text: #ffffff;
+  --text-inverse: #000000;
+  --border: rgba(255, 255, 255, 0.1);
+
+  --text-muted: #d1d5db;
+
+  --surface: rgba(255, 255, 255, 0.03);
+  --surface-hover: rgba(255, 255, 255, 0.07);
+
+  --accent: #8b5cf6;
+  --accent-hover: #a78bfa;
+
+  --button: #8b5cf6;
+  --button-hover: #a78bfa;
+
+  --icon: #c4b5fd;
+
+  --orb-1: #5b21b6;
+  --orb-2: #c026d3;
+  --orb-3: #14b8a6;
+
+  --periwinkle: #4c3f9e;
+  --peach: #8a5a3a;
+  --mint: #1f6b5c;
+}
+
+@theme {
+  --font-display: "Times New Roman", Times, serif;
+  --font-body: "Sono", sans-serif;
+
+  --color-background: var(--bg);
+  --color-input: var(--input);
+
+  --color-text-primary: var(--text);
+  --color-text-white: var(--text-inverse);
+
+  --color-border: var(--border);
+  --color-dusk: var(--dusk);
+
+  --color-text-muted: var(--text-muted);
+
+  --color-surface: var(--surface);
+  --color-surface-hover: var(--surface-hover);
+
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+
+  --color-button: var(--button);
+  --color-button-hover: var(--button-hover);
+
+  --color-icon: var(--icon);
+
+  --color-orb-1: var(--orb-1);
+  --color-orb-2: var(--orb-2);
+  --color-orb-3: var(--orb-3);
+
+  --color-ink: var(--ink);
+  --color-mist: var(--mist);
+  --color-graphite: var(--graphite);
+  --color-charcoal: var(--charcoal);
+
+  --color-violet: var(--violet);
+  --color-violet-deep: var(--violet-deep);
+  --color-magenta: var(--magenta);
+  --color-rose: var(--rose);
+  --color-amber: var(--amber);
+  --color-teal: var(--teal);
+
+  --color-periwinkle: var(--periwinkle);
+  --color-peach: var(--peach);
+  --color-mint: var(--mint);
+
+  --radius-default: var(--radius);
+
+  --animate-driftSlow: var(--drift);
+}
+
+@keyframes driftSlow {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  50% {
+    transform: translate(40px, -30px);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.theme-transition {
+  transition:
+    background-color 0.6s ease,
+    color 0.5s ease,
+    border-color 0.5s ease,
+    fill 0.5s ease,
+    stroke 0.5s ease;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button::-moz-focus-inner {
+  border: 0;
+}
+
+button:focus,
+button:focus-visible {
+  outline: none;
+}
